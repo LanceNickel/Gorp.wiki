@@ -5,8 +5,10 @@
 | `mcstart <server>` | Starts the specified server |
 | `mcstop <server>` | Takes a backup, gives a 30-second in-game warning, and shuts down the specified server |
 | `mcrestart <server>` | Takes a backup, gives a 30-second in-game warning, and then restarts the specified server |
-| `mcupdate` | Checks MCPaper for the latest stable JAR file, downloads it, and then installs it |
+| `mcupdate` | Checks MC Paper for the latest stable JAR file, downloads it, and then installs it |
 | `mcpower` | Gives a 30-second in-game warning and shuts down every server. This **does not** take backups. |
+| `cumupdate` | Updates the installation of C.U.M. |
+
 
 
 ## Backup
@@ -19,6 +21,7 @@ It will move all three world directories (overworld, nether, and end) to a tempo
 The backup destination, by default, is located at `/minecraft/backups/`. An easy configuration file for this is coming soon.
 
 
+
 ## Start
 `mcstart <server>`
 
@@ -27,6 +30,7 @@ This command starts the specified server. It creates a screen session named the 
 The `run.sh` file must be located in all server root directories, `/minecraft/<server>/run.sh`.
 
 Please do not edit or delete the run.sh file. Configuration options are coming soon.
+
 
 
 ## Stop
@@ -45,6 +49,7 @@ This command is the same as the first, but **does not** take a backup. This can 
 This command does not even give a warning, it just immediately shuts the server down.
 
 
+
 ## Restart
 `mcrestart <server>`
 
@@ -55,7 +60,8 @@ This command works much in the same way the stop command does:
 `mcrestart <server> now`
 
 
-## Update
+
+## MC Update
 `mcupdate`
 
 This command uses the API the Paper team provides to determine the latest stable JAR file available for a given game version.
@@ -63,6 +69,19 @@ This command uses the API the Paper team provides to determine the latest stable
 Once the latest JAR file is downloaded, it's sha256 checksum is tested, and if it passes it will be give execution rights and be moved to the `/minecraft/jars` folder.
 
 It will also update `/minecraft/jars/latest` to reflect the name of the latest JAR files. All servers, by default, will look here at each startup to ensure they are up-to-date. An easy way to override this is coming.
+
+
+
+## C.U.M. Update
+`cumupdate`
+
+This command clones the main branch of this very repository. It will then replace all command files located in /bin with the newer versions. Then, it will evaluate the version of your config file and add new options, if relevant. It will also update the 'run.sh' files within each server, to ensure it is also up-to-date.
+
+Please remember, **the only files that can be edited are `/minecraft/cum.conf` and each individual server's `run.sh` file**. Still then, there are limitations. The `run.sh` files will be completely overwritten, preserving only a custom JAR setting.
+
+
+
+
 
 
 
