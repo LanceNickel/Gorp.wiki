@@ -1,6 +1,6 @@
 The C.U.M. global configuration parameters are stored in `/minecraft/cum.conf`. It is important that this file is not deleted or modified in any way outside of config changes. If this file is deleted or not valid, the C.U.M. may not work.
 
-**Do not edit the CFG_VER parameter. This is used by the `cumupdate` utility to understand what changes, if any, need to be made to the configuration file.
+**Do not edit the CFG_VER parameter. This is used by the `cumupdate` utility to understand what changes, if any, need to be made to the configuration file.**
 
 Below is a reference of all the parameters in the `cum.conf` file.
 
