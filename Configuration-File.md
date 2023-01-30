@@ -22,7 +22,7 @@ This value is used by every server run.sh script when starting the server. If no
 
 
 
-## DEST=
+## DEST
 This is the destination of world backups. When `mcbackup` is run, either manually or automatically during shutdown or restart, the compressed world files will be moved to this directory. By default, backups go to the same drive the server is on. If all you are worried about is world corruption or griefing, this is fine. However, this is **NOT** suitable for disaster recovery, as the backup is not stored on a separate machine.
 
 For this reason, a global override for the backup destination can be set. Please ensure this directory is available at all times. The destination should be the folder you want all backups to be sent.
