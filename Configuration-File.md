@@ -5,7 +5,7 @@ The C.U.M. global configuration parameters are stored in `/minecraft/cum.conf`. 
 Below is a reference of all the parameters in the `cum.conf` file.
 
 ## GAMEVER
-This is the game version all instances will run by default. This value can be overridden by setting a custom JAR in an individual server's run script.
+This is the game version all instances will run by default. This value can be overridden by [setting a custom JAR](https://github.com/LanceNickel/mc-cum/wiki/Changing-Individual-Server-Settings) in an individual server's run script.
 
 This value is used by the `mcupdate` utility when searching for the latest stable version of Paper. It will look for the latest stable JAR file for the Minecraft version specified.
 
@@ -14,7 +14,7 @@ This value is used by the `mcupdate` utility when searching for the latest stabl
 
 
 ## RAM
-This is the amount of RAM each server will use by default. This value can be overridden by setting a custom RAM amount in an individual server's run script.
+This is the amount of RAM each server will use by default. This value can be overridden by [setting a custom RAM amount](https://github.com/LanceNickel/mc-cum/wiki/Changing-Individual-Server-Settings) in an individual server's run script.
 
 This value is used by every server run.sh script when starting the server. If no custom value is set, this default global value will be used.
 
