@@ -5,6 +5,8 @@
 | `mcstart <server>` | Starts the specified server |
 | `mcstop <server>` | Takes a backup, gives a 30-second in-game warning, and shuts down the specified server |
 | `mcrestart <server>` | Takes a backup, gives a 30-second in-game warning, and then restarts the specified server |
+| `mccreate <server>` | Creates a new server instance with the name you enter. |
+| `mcdelete <server>` | Deletes the specified server instance. |
 | `mcupdate` | Checks MC Paper for the latest stable JAR file, downloads it, and then installs it |
 | `mcpower` | Gives a 30-second in-game warning and shuts down every server. This **does not** take backups. |
 | `cumupdate` | Updates the installation of C.U.M. |
@@ -58,6 +60,15 @@ This command works much in the same way the stop command does:
 `mcrestart <server> fast`
 
 `mcrestart <server> now`
+
+
+
+## Create & Delete Server Instances
+`mccreate <server>`
+
+`mcdelete <server>`
+
+Server instances are individual servers with their own world save, properties, whitelists, etc. Learn more about server instances.
 
 
 
