@@ -8,6 +8,13 @@ The RAM global setting is located in `/minecraft/cum.conf`. Edit that file to ch
 
 
 
+## Before you start: Some important notes
+* To preserve your options through updates, the update script looks at very specific lines to store your options. **Do NOT change what line the options are on!** The JAR option should be on line 32, and RAM should be on 42.
+* Setting custom JAR files will mean the server instance will not use the latest JAR file when `mcupdate` is run. Please accept the risk of using an potentially out of date or unsupported JAR file.
+* Assigning too much RAM to a server can be just as bad as too little RAM. This is a good resource to determine how much you need: https://minecraft.fandom.com/wiki/Server/Requirements/Dedicated#Unix_(Linux,_BSD,_macOS)
+
+
+
 ## Custom JARs
 Using custom JAR files allows one server instance to play a different version of Minecraft. For example, a modded Forge server or retro 1.0 server can be run, while allowing other instances to remain up to date.
 
