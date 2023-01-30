@@ -6,8 +6,7 @@ The C.U.M. can handle multiple server installations and automatic JAR file updat
 
 This set of tools is very simple, below are most things you would want to do on the day-to-day:
 
-* Command Reference
-* Create a New Server
-* Delete a Server
-* Update Servers
-* Manage Backups
+* [Command Reference](https://github.com/LanceNickel/mc-cum/wiki/Command-Reference)
+* [Manage Server Instances](https://github.com/LanceNickel/mc-cum/wiki/Managing-Server-Instances)
+* [Customize Individual Instances](https://github.com/LanceNickel/mc-cum/wiki/Changing-Individual-Server-Settings)
+* [Configure C.U.M.](https://github.com/LanceNickel/mc-cum/wiki/Configuration-File)
